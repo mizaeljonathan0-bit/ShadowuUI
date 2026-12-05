@@ -37285,7 +37285,7 @@ local au=a.load'F'
 
 return function(av)
 local aw={
-Title=av.Title or"UI Library",
+Title=av.Title or"SH Eminence",
 Author=av.Author,
 Icon=av.Icon,
 IconSize=av.IconSize or 22,
