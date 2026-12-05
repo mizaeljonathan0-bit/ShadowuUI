@@ -28,7 +28,7 @@ local Notified = false
 
 return function(Config)
 	local Window = {
-		Title = Config.Title or "UI Library",
+		Title = Config.Title or "The Eminence",
 		Author = Config.Author,
 		Icon = Config.Icon,
 		IconSize = Config.IconSize or 22,
