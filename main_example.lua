@@ -5,4 +5,4 @@
 ]]
 
 
-loadstring(game:HttpGet('https://raw.githubusercontent.com/Footagesus/WindUI/refs/heads/main/main.client.lua'))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mizaeljonathan0-bit/ShadowuUI/main/dist/main.lua"))() 
